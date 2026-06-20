@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>KingQalam Studios | Premium Visual Novel Narrative Design & Scriptwriting</title>
+    <meta name="description" content="KingQalam Studios crafts premium interactive visual novels, choice-driven strategy games, and high-suspense thrillers. Hire for expert game scriptwriting, dialogue writing, and narrative design.">
+    <meta name="keywords" content="KingQalam, KingQalam Studios, visual novel scriptwriter, narrative designer, game writer, game developer, RenPy dialogue editor, interactive fiction writer, The Lost Cipher game, Sultan Save Your Empire, freelance narrative assets">
+    <meta name="author" content="KingQalam Studios">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://yourusername.github.io/">
+
+   
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourusername.github.io/">
+    <meta property="og:title" content="KingQalam Studios | Premium Visual Novel Design">
+    <meta property="og:description" content="Expert narrative design and high-depth scriptwriting for immersive, choice-driven video games and visual novels. Check our playable web titles.">
+    <meta property="og:image" content="imagekingqalam.jpg">
+
+    
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://yourusername.github.io/">
+    <meta property="twitter:title" content="KingQalam Studios | Premium Visual Novel Narrative Design">
+    <meta property="twitter:description" content="Expert narrative design and high-depth scriptwriting for immersive, choice-driven video games and visual novels.">
+    <meta property="twitter:image" content="imagekingqalam.jpg">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "KingQalam Studios",
+      "image": "imagekingqalam.jpg",
+      "description": "Premium narrative design and scriptwriting services specializing in choice-driven interactive fiction, visual novels, and complex branching logic matrices.",
+      "url": "https://yourusername.github.io/",
+      },
+      "knowsAbout": ["Visual Novel Writing", "Game Narrative Design", "Scriptwriting", "RenPy Development", "Branching Dialogue Architecture", "Game Direction"],
+      "priceRange": "$$"
+    }
+    </script>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+
+        :root {
+            --bg-base: #0a0a0b;        
+            --bg-surface: #121214;     
+            --accent-gold: #fbbf24;    
+            --text-main: #ffffff;
+            --text-muted: #a1a1aa;
+            --border-color: #27272a;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-base);
+            color: var(--text-main);
+            font-family: 'Crimson Pro', serif;
+            scroll-behavior: smooth;
+            line-height: 1.5;
+            font-size: 1.2rem;
+        }
+
+        nav {
+            background-color: var(--bg-base);
+            border-bottom: 1px solid var(--border-color);
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            z-index: 100;
+        }
+
+        nav .logo {
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+
+        nav ul a:hover {
+            color: var(--accent-gold);
+        }
+
+
+        .hero-banner-container {
+            position: relative;
+            height: 75vh;
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .hero-slides {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+
+        .hero-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            opacity: 0;
+            transition: opacity 0.8s ease-in-out;
+        }
+
+        .hero-slide::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(rgba(10, 10, 11, 0.3), rgba(10, 10, 11, 0.95));
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+        }
+
+        .hero-content {
+            position: absolute;
+            bottom: 60px;
+            left: 40px;
+            max-width: 800px;
+            z-index: 10;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            line-height: 1.1;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+        }
+
+        .hero-content p {
+            font-size: 1.3rem;
+            color: var(--text-muted);
+            margin-bottom: 25px;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.8);
+        }
+
+        .btn-primary {
+            background-color: var(--accent-gold);
+            color: var(--bg-base);
+            padding: 12px 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            text-decoration: none;
+            display: inline-block;
+            transition: opacity 0.3s;
+            box-shadow: 0px 4px 15px rgba(251, 191, 36, 0.3);
+        }
+
+        .btn-primary:hover {
+            opacity: 0.9;
+        }
+
+        .hero-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.5);
+            color: #fff;
+            border: 1px solid var(--border-color);
+            padding: 15px 20px;
+            cursor: pointer;
+            font-size: 1.5rem;
+            z-index: 15;
+            transition: all 0.3s;
+        }
+        .hero-arrow:hover { background: var(--accent-gold); color: #000; }
+        .hero-prev { left: 20px; }
+        .hero-next { right: 20px; }
+
+
+        main {
+            padding: 60px 40px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-heading {
+            font-size: 2.2rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 35px;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 10px;
+        }
+
+      
+        .capcom-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-bottom: 80px;
+        }
+
+        .capcom-card {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.2s, border-color 0.2s;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .capcom-card:hover {
+            transform: scale(1.02);
+            border-color: var(--accent-gold);
+        }
+
+        .card-img {
+            height: 240px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .card-body {
+            padding: 20px;
+            flex-grow: 1;
+        }
+
+        .card-body h3 {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+            color: #fff;
+        }
+
+        .card-body p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            text-align: justify;
+        }
+
+        
+        .card-slider-container {
+            position: relative;
+            height: 240px;
+            overflow: hidden;
+        }
+        .card-slides {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+        .card-slide-img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+        .card-slide-img.active {
+            opacity: 1;
+        }
+        .card-slider-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.6);
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            z-index: 10;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .card-prev-arrow { left: 10px; }
+        .card-next-arrow { right: 10px; }
+        
+        .card-slider-arrow:hover {
+            background: var(--accent-gold);
+            color: #000;
+        }
+        .card-slider-dots {
+            position: absolute;
+            bottom: 15px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            z-index: 10;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .card-dot {
+            width: 10px;
+            height: 10px;
+            background-color: rgba(255, 255, 255, 0.4);
+            border-radius: 50%;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .card-dot.active-dot, .card-dot:hover {
+            background-color: var(--accent-gold);
+        }
+        .capcom-card:hover .card-slider-arrow,
+        .capcom-card:hover .card-slider-dots {
+            opacity: 1;
+        }
+
+        /* === CONTACT SECTION === */
+        .contact-box {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            padding: 45px;
+            text-align: center;
+        }
+
+        .contact-box h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .contact-box p {
+            color: var(--text-muted);
+            margin-bottom: 30px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .social-btn {
+            padding: 12px 25px;
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 1.1rem;
+            display: inline-block;
+            transition: transform 0.2s;
+        }
+        .social-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .fiverr-link {
+            background-color: #1dbf73;
+            color: #fff;
+        }
+
+        .gmail-display {
+            background-color: #27272a;
+            color: #fff;
+            border: 1px solid var(--border-color);
+            font-family: monospace;
+            cursor: default;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #52525b;
+            font-size: 1rem;
+            border-top: 1px solid var(--border-color);
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <nav>
+        <div class="logo" style="display: flex; align-items: center; gap: 12px; color: #ffffff;">
+            <img src="imagekingqalam.jpg" alt="KingQalam Studios Crown Logo" style="height: 45px; width: auto; filter: drop-shadow(0px 2px 4px rgba(0,0,0,0.5));">
+            KingQalam Studios
+        </div>
+        <ul>
+            <li><a href="#games">Games</a></li>
+            <li><a href="#offers">What We Offer</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+  
+    <div class="hero-banner-container">
+        <div class="hero-slides">
+            <div class="hero-slide active" style="background-image: url('sultan9.jpeg');" title="Sultan: Save Your Empire Visual Novel Gameplay Scene 1"></div>
+            <div class="hero-slide" style="background-image: url('sultan2.jpeg');" title="Sultan: Save Your Empire Visual Novel Gameplay Scene 2"></div>
+            <div class="hero-slide" style="background-image: url('sultan8.jpeg');" title="Sultan: Save Your Empire Visual Novel Gameplay Scene 3"></div>
+        </div>
+        
+        <button class="hero-arrow hero-prev" onclick="moveHeroSlide(-1)" aria-label="Previous Slide">&#10094;</button>
+        <button class="hero-arrow hero-next" onclick="moveHeroSlide(1)" aria-label="Next Slide">&#10095;</button>
+
+        <div class="hero-content">
+            <h1>KINGQALAM STUDIOS</h1>
+            <p>We at KINGQALAM Studios merge the cinematic experience that you would expect from a Hollywood film with the interactive expereience of Visual Novels in order to create highly immersive video game narratives with strong characters and meaningful dialogues.</p>
+            <a href="/game/index.html" class="btn-primary">Play Sultan On Web</a>
+        </div>
+    </div>
+
+    
+    <main>
+
+        
+        <section id="games" aria-label="Featured Video Games">
+            <h2 class="section-heading">Featured Titles</h2>
+            <div class="capcom-grid">
+                
+               
+                <div class="capcom-card">
+                    <div class="card-slider-container" id="sultan-card-slider">
+                        <div class="card-slides">
+                            <div class="card-slide-img active" style="background-image: url('sultan1.jpeg');" title="Sultan Screen 1"></div>
+                            <div class="card-slide-img" style="background-image: url('sultan2.jpeg');" title="Sultan Screen 2"></div>
+                            <div class="card-slide-img" style="background-image: url('sultan8.jpeg');" title="Sultan Screen 3"></div>
+                        </div>
+                        <button class="card-slider-arrow card-prev-arrow" onclick="moveCardSlide('sultan', -1)">&#10094;</button>
+                        <button class="card-slider-arrow card-next-arrow" onclick="moveCardSlide('sultan', 1)">&#10095;</button>
+                        <div class="card-slider-dots">
+                            <span class="card-dot active-dot" onclick="setCardSlide('sultan', 0)"></span>
+                            <span class="card-dot" onclick="setCardSlide('sultan', 1)"></span>
+                            <span class="card-dot" onclick="setCardSlide('sultan', 2)"></span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Sultan: Save Your Empire</h3>
+                        <p>Sultan: Save Your Empire is a visually stunning political narrative-drama set in a neo Mughal-Ottoman era, where you play as a King, making decisions and navigating through court intrigues and conspiracies. Your decisions alter the game narrative and have an impact on the ending.</p>
+                        <a href="/game/index.html" class="btn-primary" style="margin-top: 15px; padding: 8px 20px; font-size: 0.95rem;">Play On Web</a>
+                    </div>
+                </div>
+
+                
+                <div class="capcom-card">
+                    <div class="card-slider-container" id="cipher-card-slider">
+                        <div class="card-slides">
+                            <div class="card-slide-img active" style="background-image: url('cipher6.png');" title="The Lost Cipher Main Featured Screen"></div>
+                            <div class="card-slide-img" style="background-image: url('cipher1.png');" title="The Lost Cipher Clue Screen 1"></div>
+                            <div class="card-slide-img" style="background-image: url('cipher2.png');" title="The Lost Cipher Clue Screen 2"></div>
+                            <div class="card-slide-img" style="background-image: url('cipher3.png');" title="The Lost Cipher Clue Screen 3"></div>
+                        </div>
+                        <button class="card-slider-arrow card-prev-arrow" onclick="moveCardSlide('cipher', -1)">&#10094;</button>
+                        <button class="card-slider-arrow card-next-arrow" onclick="moveCardSlide('cipher', 1)">&#10095;</button>
+                        <div class="card-slider-dots">
+                            <span class="card-dot active-dot" onclick="setCardSlide('cipher', 0)"></span>
+                            <span class="card-dot" onclick="setCardSlide('cipher', 1)"></span>
+                            <span class="card-dot" onclick="setCardSlide('cipher', 2)"></span>
+                            <span class="card-dot" onclick="setCardSlide('cipher', 3)"></span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3>The Lost Cipher</h3>
+                        <p>The Lost Cipher is a detective crime-thriller visual novel featuring clickable clue icons and realistic dialogue choices each moving the flow of story towards achieving a certain ending out of many.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        
+        <section id="offers" aria-label="What KINGQALAM Studios Offers">
+            <h2 class="section-heading">What KINGQALAM Studios offers</h2>
+            <div class="capcom-grid">
+                
+                
+                <div class="capcom-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=600');" title="Game Direction and Design Matrix Architecture"></div>
+                    <div class="card-body">
+                        <h3>Game Development</h3>
+                        <p>Offering complete game development with immersive script, branching dialogues, variable-based narrative flow and strong character development.</p>
+                    </div>
+                </div>
+
+               
+                <div class="capcom-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=600');" title="Cinematic Scriptwriting Asset Portfolio"></div>
+                    <div class="card-body">
+                        <h3>Cinematic Level Scriptwriting</h3>
+                        <p>Our scriptwriting and direction portfolio spans documentaries, short films, and video games especially visual novels.</p>
+                    </div>
+                </div>
+
+              
+                <div class="capcom-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=600');" title="Visual Novel Script Editing Portfolio"></div>
+                    <div class="card-body">
+                        <h3>Expert Level Design Suggestions</h3>
+                        <p>Just wrote a script for a video game? Send us now for expert level script correction and design suggestions.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+       
+        <section id="contact" class="contact-box" aria-label="Contact KingQalam Studios">
+            <h2>Work with Us!</h2>
+            <p>Contact KingQalam Studios if you want a blockbuster level visual novel game.</p>
+            <div class="social-links">
+                <a href="https://www.fiverr.com/s/gDe1VQE" target="_blank" class="social-btn fiverr-link" rel="noopener">Fiverr Link</a>
+                <span class="social-btn gmail-display"><i class="fa-solid fa-envelope" style="color: var(--accent-gold); margin-right: 8px;"></i>muhammadhank111@gmail.com</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 KingQalam Studios. All Rights Reserved. Professional Visual Novel Narrative Game Design Services.</p>
+    </footer>
+
+  
+    <script>
+        
+        let heroIndex = 0;
+        const heroSlides = document.querySelectorAll('.hero-slide');
+        
+        function showHeroSlide(index) {
+            if (index >= heroSlides.length) heroIndex = 0;
+            if (index < 0) heroIndex = heroSlides.length - 1;
+            heroSlides.forEach(slide => slide.classList.remove('active'));
+            heroSlides[heroIndex].classList.add('active');
+        }
+        
+        function moveHeroSlide(step) {
+            heroIndex += step;
+            showHeroSlide(heroIndex);
+        }
+        
+        setInterval(() => {
+            heroIndex++;
+            showHeroSlide(heroIndex);
+        }, 4000);
+
+        
+        const cardSliders = {
+            sultan: { index: 0, slides: null, dots: null },
+            cipher: { index: 0, slides: null, dots: null }
+        };
+
+       
+        document.addEventListener("DOMContentLoaded", () => {
+            // Setup Sultan
+            const sultanCont = document.getElementById('sultan-card-slider');
+            cardSliders.sultan.slides = sultanCont.querySelectorAll('.card-slide-img');
+            cardSliders.sultan.dots = sultanCont.querySelectorAll('.card-dot');
+
+           
+            const cipherCont = document.getElementById('cipher-card-slider');
+            cardSliders.cipher.slides = cipherCont.querySelectorAll('.card-slide-img');
+            cardSliders.cipher.dots = cipherCont.querySelectorAll('.card-dot');
+        });
+
+        function updateCardSliderUI(key) {
+            const config = cardSliders[key];
+            if (!config.slides) return;
+
+            if (config.index >= config.slides.length) config.index = 0;
+            if (config.index < 0) config.index = config.slides.length - 1;
+
+            config.slides.forEach(slide => slide.classList.remove('active'));
+            config.dots.forEach(dot => dot.classList.remove('active-dot'));
+
+            config.slides[config.index].classList.add('active');
+            config.dots[config.index].classList.add('active-dot');
+        }
+
+        function moveCardSlide(key, step) {
+            cardSliders[key].index += step;
+            updateCardSliderUI(key);
+        }
+
+        function setCardSlide(key, index) {
+            cardSliders[key].index = index;
+            updateCardSliderUI(key);
+        }
+    </script>
+
+</body>
+</html>
